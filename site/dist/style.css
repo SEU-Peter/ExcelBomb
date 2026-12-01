@@ -49,3 +49,7 @@ main,.header-inner{max-width:1800px}.workspace{overflow:visible}.work-grid{grid-
 .merge-bulk{padding:16px;background:#f3f7f4;border:1px solid #dce7de;border-radius:10px;margin-bottom:16px}.merge-bulk h3{font-size:14px;margin:0 0 12px}.merge-bulk-fields{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap}.merge-bulk-fields label{flex:1;min-width:100px}.merge-bulk-fields input,.merge-range-fields input,.merge-range-fields select{width:100%;margin-top:6px}.merge-range-fields{display:flex;gap:16px;margin-top:12px}.merge-range-fields>label{flex:1;min-width:0}.preserve-format-option{margin-top:20px}.merge-bulk .field-help{margin-bottom:0}@media(max-width:480px){.merge-bulk-fields .button{width:100%}.merge-range-fields{display:block}.merge-range-fields>label{display:block;margin-bottom:12px}}
 
 .merge-bulk-fields input,.merge-range-fields input{height:42px;padding:9px 12px;border:1px solid var(--line);border-radius:7px;background:white;color:var(--text);font-size:14px}.merge-range-fields label,.merge-bulk-fields label{font-size:13px;color:#506b59}
+
+/* Shared copyright treatment, matching Reminder. */
+footer.suite-footer{display:block;max-width:none;margin:0;padding:22px 8px 26px;border:0;background:transparent;text-align:center;color:var(--muted);font:12px/1.8 'DM Sans',-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;letter-spacing:normal;box-shadow:none}
+footer.suite-footer .script-name{font:400 21px/1.8 Pacifico,cursive;letter-spacing:normal;margin:0 2px;color:var(--green)}

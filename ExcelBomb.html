@@ -53,13 +53,17 @@ main,.header-inner{max-width:1800px}.workspace{overflow:visible}.work-grid{grid-
 
 .merge-bulk-fields input,.merge-range-fields input{height:42px;padding:9px 12px;border:1px solid var(--line);border-radius:7px;background:white;color:var(--text);font-size:14px}.merge-range-fields label,.merge-bulk-fields label{font-size:13px;color:#506b59}
 
+/* Shared copyright treatment, matching Reminder. */
+footer.suite-footer{display:block;max-width:none;margin:0;padding:22px 8px 26px;border:0;background:transparent;text-align:center;color:var(--muted);font:12px/1.8 'DM Sans',-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;letter-spacing:normal;box-shadow:none}
+footer.suite-footer .script-name{font:400 21px/1.8 Pacifico,cursive;letter-spacing:normal;margin:0 2px;color:var(--green)}
+
 </style></head>
 <body>
 <header class="topbar"><div class="header-inner"><a href="#" class="brand" aria-label="ExcelBomb">ExcelBomb<span class="brand-spark" aria-hidden="true">✳</span></a><div class="header-actions"><span class="local-badge"><span data-icon="shield"></span>文件仅在浏览器处理</span><button class="help-button" data-action="help"><span data-icon="help"></span><span>使用说明</span></button></div></div></header>
 <main>
   <div class="tool-strip"><nav id="tool-tabs" class="tools" role="tablist" aria-label="Excel 工具"></nav><span class="workspace-label">表格工作台</span></div>
   <section class="workspace" role="tabpanel" id="tool-panel" aria-labelledby="workspace-title"><div class="workspace-heading"><div><h1 id="workspace-title"></h1><p id="workspace-desc"></p></div><button class="sample-button" data-action="sample"><span data-icon="play"></span>试试示例</button></div><div id="steps" class="steps"></div><div id="processing" class="processing-bar" role="status" aria-live="polite" hidden></div><div id="work-content"></div></section>
-  <footer><p class="copyright">© 2026 万晔 · 版权所有</p></footer>
+  <footer class="suite-footer">© 2026 Designed by <span class="script-name">Wan Ye</span></footer>
 </main>
 <div id="toast" role="status" aria-live="polite"></div><dialog id="modal"><div id="modal-content"></div><button class="button secondary" data-action="close-modal">知道了</button></dialog>
 <input type="file" id="file-picker" accept=".xlsx,.xls,.csv" hidden>
