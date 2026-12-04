@@ -111,24 +111,9 @@ def cover(project, dark):
 
 
 def icons(output):
-    paths = {
-        "open": 'M14 4h6v6M20 4 11 13M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5',
-        "file": 'M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9ZM14 3v6h6M9 14h6M9 17h6',
-        "download": 'M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5',
-        "book": 'M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v14',
-        "history": 'M4 10a8 8 0 1 1 1 7M4 4v6h6M12 7v5l3 2',
-        "play": 'M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM10 8l6 4-6 4Z',
-        "layers": 'm12 3 10 5-10 5L2 8Zm-9 10 9 5 9-5M3 18l9 5 9-5',
-        "shield": 'm12 3-8 3v6c0 5 8 9 8 9s8-4 8-9V6Zm-4 9 3 3 5-6',
-        "pen": 'm15 5 4 4M4 20l4-1L20 7a2.8 2.8 0 0 0-4-4L4 15ZM4 20h6',
-        "split": 'M4 4h16v5H4ZM8 9v5H4v6h6v-6H8M16 9v5h-2v6h6v-6h-4',
-        "merge": 'M4 4h6v6H4ZM14 4h6v6h-6ZM7 10v4h10v-4M12 14v6M7 20h10',
-        "search": 'M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6M7 8h6M7 11h4',
-    }
-    folder = output / "icons"
-    folder.mkdir(exist_ok=True)
-    for name, data in paths.items():
-        (folder / f"{name}.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="{data}" fill="none" stroke="#78916e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>\n', encoding="utf-8")
+    from readme_diagram import write_icons, write_diagrams
+    write_icons(output)
+    write_diagrams(output)
 
 
 def main():

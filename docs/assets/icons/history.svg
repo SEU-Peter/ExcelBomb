@@ -1,1 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6M12 7v5l3 2" fill="none" stroke="#78916e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" color="#6c8565">
+  <metadata>Lucide icon: clock; source commit 8e3f283942b76e31d97515695d2cc250db1f2fa4; license: ../licenses/Lucide.txt</metadata><circle cx="12" cy="12" r="10" />
+  <path d="M12 6v6l4 2" />
+</svg>

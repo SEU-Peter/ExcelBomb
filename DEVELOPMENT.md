@@ -112,7 +112,7 @@ CGO_ENABLED=0 /绝对路径/go1.20.14/bin/go test ./...
 
 ## README 封面与图标
 
-封面与图标由 `scripts/build-readme-assets.py` 生成，独立于网页功能构建。ExcelBomb 字标直接读取网页使用的 `site/dist/vendor/pacifico.ttf`，经 HarfBuzz 排版后转换为 SVG 路径，保证 GitHub 显示同款连笔字体，不依赖访问者安装字体或加载外部资源。字体授权保留在原资源许可证目录。
+封面、功能图解与图标由 `scripts/build-readme-assets.py` 生成，独立于网页功能构建。ExcelBomb 字标直接读取网页使用的 `site/dist/vendor/pacifico.ttf`，经 HarfBuzz 排版后转换为 SVG 路径，保证 GitHub 显示同款连笔字体，不依赖访问者安装字体或加载外部资源。字体授权保留在原资源许可证目录。
 
 仅重新生成文档资源时，准备独立的 Python 环境：
 
@@ -123,7 +123,11 @@ python3 -m venv .local-backups/docs-assets-venv
 python3 scripts/check-repository.py
 ```
 
-更新后检查浅色、深色封面及手机阅读效果。图标使用与界面一致的线框语言；图片内保留说明文字，README 图标不替代可读的章节标题。此流程不修改软件功能、不生成安装包或 Release。
+功能图解的版式实现位于 `scripts/readme_diagram.py`，生成桌面 / 手机及浅色 / 深色四份 SVG，README 的 `<picture>` 根据屏幕和主题选择。
+
+图标原始资源固定在 `docs/assets/icons/source/manifest.json` 指定的 Lucide 提交，原始 SVG 与许可证随仓库提供。生成过程不联网、不修改上游图形，只统一展示色和尺寸；图解也复用同一套图标。
+
+更新后检查浅色、深色封面、图解及手机阅读效果。README 不使用界面截图；图标不替代可读的章节标题。此流程不修改软件功能、不生成安装包或 Release。
 
 ## 发布
 

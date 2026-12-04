@@ -17,7 +17,12 @@
 
 ExcelBomb 是一个在浏览器中处理数据的 Excel 工作台。把一张表拆成多份，把多份表按字段合在一起，或用参照表补回需要的信息。无需安装 Office，支持读取 `.xlsx`、`.xls`、`.csv`，统一导出 `.xlsx`。
 
-![ExcelBomb 使用虚构样例展示拆表字段设置、数据预览和分组结果](docs/assets/overview.png)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/assets/guide-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="docs/assets/guide-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/guide-dark.svg">
+  <img alt="拆表：一份表按字段分成多份 Excel 或 ZIP；合表：多份表按表头对齐为一份；Lookup：主表与参照表关联，补回指定字段，未匹配保持空白。" src="docs/assets/guide-light.svg" width="1200">
+</picture>
 
 ## <img src="docs/assets/icons/play.svg" width="22" height="22" alt=""> 开始使用
 
@@ -85,4 +90,4 @@ python3 site/scripts/local_server.py --serve
 
 © 2026 万晔 · Designed by **Wan Ye** · [All in WAN 工具集](https://github.com/SEU-Peter/All-in-WAN)
 
-项目自身尚未声明开源许可证。SheetJS、JSZip、字体及兼容组件遵循各自许可证，见 [第三方资源授权](site/dist/vendor/licenses)。All in WAN 仓库目前为私有，访问需要相应账号权限。
+项目自身尚未声明开源许可证。SheetJS、JSZip、字体及兼容组件遵循各自许可证，见 [第三方资源授权](site/dist/vendor/licenses)。文档图标使用 [Lucide](https://github.com/lucide-icons/lucide)，原始授权见 [Lucide 许可证](docs/assets/licenses/Lucide.txt)。All in WAN 仓库目前为私有，访问需要相应账号权限。
