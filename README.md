@@ -5,22 +5,16 @@
 </picture>
 
 <p align="center">
-  <a href="https://github.com/SEU-Peter/ExcelBomb/releases/latest"><img src="https://img.shields.io/github/v/release/SEU-Peter/ExcelBomb?style=flat&amp;label=release&amp;labelColor=343e36&amp;color=188451" alt="最新版本"></a>
-  <a href="https://github.com/SEU-Peter/ExcelBomb/actions/workflows/checks.yml"><img src="https://github.com/SEU-Peter/ExcelBomb/actions/workflows/checks.yml/badge.svg?branch=main" alt="仓库自动检查状态"></a>
-  <a href="https://github.com/SEU-Peter/ExcelBomb/stargazers"><img src="https://img.shields.io/github/stars/SEU-Peter/ExcelBomb?style=flat&amp;logo=github&amp;label=Stars&amp;labelColor=343e36&amp;color=8a7450" alt="GitHub Stars"></a>
-  <a href="https://github.com/SEU-Peter/ExcelBomb/commits/main/"><img src="https://img.shields.io/github/last-commit/SEU-Peter/ExcelBomb/main?style=flat&amp;label=last%20commit&amp;labelColor=343e36&amp;color=6c8565" alt="最近提交时间"></a>
-  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-647f60?style=flat&amp;labelColor=343e36" alt="欢迎贡献"></a>
-</p>
-
-<p align="center">
   <strong>拆表 · 合表 · Lookup</strong> · 浏览器本机处理 · 在线与离线
 </p>
 <p align="center">
-  <a href="https://seu-peter.github.io/ExcelBomb/"><img src="docs/assets/icons/open.svg" width="16" height="16" alt=""> <strong>在线使用</strong></a> ·
-  <a href="https://seu-peter.github.io/ExcelBomb/ExcelBomb.html">离线单文件</a> ·
-  <a href="https://github.com/SEU-Peter/ExcelBomb/releases"><img src="docs/assets/icons/download.svg" width="16" height="16" alt=""> 下载客户端</a> ·
-  <a href="docs/usage.md">使用指南</a> ·
-  <a href="CHANGELOG.md">更新记录</a>
+  <a href="https://seu-peter.github.io/ExcelBomb/"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E4%BD%BF%E7%94%A8-188451?style=flat" alt="在线使用"></a>
+  <a href="https://seu-peter.github.io/ExcelBomb/ExcelBomb.html"><img src="https://img.shields.io/badge/%E7%A6%BB%E7%BA%BF%E5%8D%95%E6%96%87%E4%BB%B6-426b54?style=flat" alt="离线单文件"></a>
+  <a href="https://github.com/SEU-Peter/ExcelBomb/releases"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%E5%AE%A2%E6%88%B7%E7%AB%AF-426b54?style=flat" alt="下载客户端"></a>
+  <a href="docs/usage.md"><img src="https://img.shields.io/badge/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-647f60?style=flat" alt="使用指南"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E8%AE%B0%E5%BD%95-647f60?style=flat" alt="更新记录"></a>
+  <a href="https://github.com/SEU-Peter/ExcelBomb/releases/latest"><img src="https://img.shields.io/github/v/release/SEU-Peter/ExcelBomb?style=flat&amp;label=%E7%89%88%E6%9C%AC&amp;labelColor=343e36&amp;color=188451" alt="最新版本"></a>
+  <a href="https://github.com/SEU-Peter/ExcelBomb/commits/main/"><img src="https://img.shields.io/github/last-commit/SEU-Peter/ExcelBomb/main?style=flat&amp;label=%E6%9B%B4%E6%96%B0&amp;labelColor=343e36&amp;color=6c8565" alt="最近更新时间"></a>
 </p>
 
 ExcelBomb 是一个在浏览器中处理数据的 Excel 工作台。把一张表拆成多份，把多份表按字段合在一起，或用参照表补回需要的信息。无需安装 Office，支持读取 `.xlsx`、`.xls`、`.csv`，统一导出 `.xlsx`。
