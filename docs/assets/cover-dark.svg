@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+      <title id="title">ExcelBomb</title><desc id="desc">让表格工作，更顺手。 拆表 · 合表 · Lookup</desc>
+      <rect width="1200" height="340" rx="28" fill="#202621"/>
+      <g font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+        <g transform="translate(54 25) scale(.42)" color="#b4bfaa"><path d="M50 40C40 31 33 25 25 25C16 25 11.5 31 11.5 38.5C11.5 46 17.5 52.5 25 52.5C34 52.5 41.5 46 50 40C58.5 33.5 66 25 75 25C84 25 88.5 31 88.5 38.5C88.5 46 82.5 52.5 75 52.5C66 52.5 58.5 46 50 40M50 40V79" fill="none" stroke="currentColor" stroke-width="4.3" stroke-linecap="round"/><circle cx="72" cy="38.5" r="3.4" fill="#8ac49d"/></g>
+        <text x="106" y="53" font-size="16" letter-spacing="2.2" fill="#b4bfaa">TOOLS BY WAN YE</text>
+        <text x="60" y="158" font-size="79" font-weight="600" letter-spacing="-3" fill="#f0f2e9">ExcelBomb</text>
+        <text x="63" y="212" font-size="28" fill="#f0f2e9">让表格工作，更顺手。</text>
+        <text x="63" y="255" font-size="19" fill="#b4bfaa">拆表 · 合表 · Lookup</text>
+        <path d="M63 289H119" stroke="#8ac49d" stroke-width="3"/>
+        <text x="135" y="295" font-size="14" letter-spacing="1.7" fill="#b4bfaa">YOUR SPREADSHEETS, SIMPLIFIED.</text>
+        <g transform="translate(826 67) rotate(-6 130 110)">
+          <rect x="9" y="10" width="253" height="211" rx="23" fill="#3b4739"/>
+          <rect width="253" height="211" rx="23" fill="#188451"/>
+          <text x="22" y="45" fill="#f3f8f0" font-size="24" font-weight="600">ExcelBomb</text>
+          <path d="M22 67H231" stroke="#91c7a4"/>
+          <rect x="22" y="91" width="44" height="25" rx="4" fill="#eef7ef"/><rect x="73" y="91" width="44" height="25" rx="4" fill="#d4e8d8"/><rect x="124" y="91" width="44" height="25" rx="4" fill="#eef7ef"/><rect x="175" y="91" width="44" height="25" rx="4" fill="#eef7ef"/><rect x="22" y="126" width="44" height="25" rx="4" fill="#eef7ef"/><rect x="73" y="126" width="44" height="25" rx="4" fill="#d4e8d8"/><rect x="124" y="126" width="44" height="25" rx="4" fill="#eef7ef"/><rect x="175" y="126" width="44" height="25" rx="4" fill="#eef7ef"/><rect x="22" y="161" width="44" height="25" rx="4" fill="#eef7ef"/><rect x="73" y="161" width="44" height="25" rx="4" fill="#d4e8d8"/><rect x="124" y="161" width="44" height="25" rx="4" fill="#eef7ef"/><rect x="175" y="161" width="44" height="25" rx="4" fill="#eef7ef"/>
+        </g>
+      </g>
+    </svg>

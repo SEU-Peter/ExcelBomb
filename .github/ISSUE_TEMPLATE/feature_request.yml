@@ -1,0 +1,17 @@
+name: 功能建议
+description: 说明你想解决的具体问题
+title: "[Feature] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 使用场景与问题
+      description: 现在怎样操作，哪一步不顺手？请使用虚构场景。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 希望的行为与可接受的替代方式
+    validations:
+      required: true

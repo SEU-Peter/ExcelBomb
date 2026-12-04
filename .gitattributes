@@ -1,0 +1,6 @@
+# Documentation uses LF; runtime scripts retain their existing platform rules.
+*.md text eol=lf
+*.svg text eol=lf
+*.png binary
+*.jpg binary
+*.ttf binary
