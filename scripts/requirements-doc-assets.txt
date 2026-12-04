@@ -1,0 +1,3 @@
+# Optional authoring dependencies; not needed to use the app or view the README.
+fonttools==4.58.0
+uharfbuzz==0.50.0

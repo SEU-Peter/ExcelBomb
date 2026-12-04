@@ -8,18 +8,18 @@
   <strong>拆表 · 合表 · Lookup</strong> · 浏览器本机处理 · 在线与离线
 </p>
 <p align="center">
-  <a href="https://seu-peter.github.io/ExcelBomb/"><strong>在线使用</strong></a> ·
-  <a href="https://seu-peter.github.io/ExcelBomb/ExcelBomb.html">离线单文件</a> ·
-  <a href="https://github.com/SEU-Peter/ExcelBomb/releases">下载客户端</a> ·
-  <a href="docs/usage.md">使用指南</a> ·
-  <a href="CHANGELOG.md">更新记录</a>
+  <a href="https://seu-peter.github.io/ExcelBomb/"><img src="docs/assets/icons/open.svg" width="16" height="16" alt=""> <strong>在线使用</strong></a> ·
+  <a href="https://seu-peter.github.io/ExcelBomb/ExcelBomb.html"><img src="docs/assets/icons/file.svg" width="16" height="16" alt=""> 离线单文件</a> ·
+  <a href="https://github.com/SEU-Peter/ExcelBomb/releases"><img src="docs/assets/icons/download.svg" width="16" height="16" alt=""> 下载客户端</a> ·
+  <a href="docs/usage.md"><img src="docs/assets/icons/book.svg" width="16" height="16" alt=""> 使用指南</a> ·
+  <a href="CHANGELOG.md"><img src="docs/assets/icons/history.svg" width="16" height="16" alt=""> 更新记录</a>
 </p>
 
 ExcelBomb 是一个在浏览器中处理数据的 Excel 工作台。把一张表拆成多份，把多份表按字段合在一起，或用参照表补回需要的信息。无需安装 Office，支持读取 `.xlsx`、`.xls`、`.csv`，统一导出 `.xlsx`。
 
 ![ExcelBomb 使用虚构样例展示拆表字段设置、数据预览和分组结果](docs/assets/overview.png)
 
-## 开始使用
+## <img src="docs/assets/icons/play.svg" width="22" height="22" alt=""> 开始使用
 
 1. 打开 **[在线工作台](https://seu-peter.github.io/ExcelBomb/)**，或下载 [离线单文件](https://seu-peter.github.io/ExcelBomb/ExcelBomb.html) 后用现代浏览器打开。
 2. 选择拆表、合表或 Lookup，导入文件；也可以先点“试试示例”。
@@ -27,17 +27,17 @@ ExcelBomb 是一个在浏览器中处理数据的 Excel 工作台。把一张表
 
 > 网页、离线文件和本地服务都在当前浏览器内读取与处理表格，不上传表格内容。数据在内存中，刷新或关闭页面后清空，请及时下载结果。
 
-## 三种操作
+## <img src="docs/assets/icons/layers.svg" width="22" height="22" alt=""> 三种操作
 
 | 功能 | 可以完成的工作 | 关键细节 |
 | --- | --- | --- |
-| **拆表** | 按指定字段分组，生成多份 Excel 并打包 ZIP | 连续展示全部分组，支持搜索、改名、合并和撤销；文件名如 `一室-23.xlsx` |
-| **合表** | 多份表按字段名称对齐，合并后预览导出 | 批量或逐个设置行号，保留 XLSX 原表格式，整理重复表头和备注 |
-| **Lookup** | 按匹配字段补回一列或多列信息 | 保留补零编号，核对重复值，未匹配返回单元格保持真正空白 |
+| <img src="docs/assets/icons/split.svg" width="18" height="18" alt="">&nbsp;**拆表** | 按指定字段分组，生成多份 Excel 并打包 ZIP | 连续展示全部分组，支持搜索、改名、合并和撤销；文件名如 `一室-23.xlsx` |
+| <img src="docs/assets/icons/merge.svg" width="18" height="18" alt="">&nbsp;**合表** | 多份表按字段名称对齐，合并后预览导出 | 批量或逐个设置行号，保留 XLSX 原表格式，整理重复表头和备注 |
+| <img src="docs/assets/icons/search.svg" width="18" height="18" alt="">&nbsp;**Lookup** | 按匹配字段补回一列或多列信息 | 保留补零编号，核对重复值，未匹配返回单元格保持真正空白 |
 
 合表按第一份文件保留标题、表头与列宽，各明细行沿用自身样式。可查看清理明细并选择是否重新汇总；相同业务记录不会被当作重复数据删除。图片、图表、宏及跨表公式不复制，旧 XLS 保留格式需先转为 XLSX。详细操作与容量限制见 [使用指南](docs/usage.md)。
 
-## 下载与版本
+## <img src="docs/assets/icons/download.svg" width="22" height="22" alt=""> 下载与版本
 
 | 入口 / 平台 | 当前版本 | 获取方式 |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ Win7 包完整解压后，双击顶层的 `01-Install-ExcelBomb.exe`；`00-Start
 
 > **Win7 验证边界：** 已完成构建、静态检查和现代浏览器内的兼容路径测试，尚未在真实 Win7 / IE11 机器上验证。目标为 Win7 SP1 与 IE11 标准模式，不支持 IE8 / IE9 / IE10。详见 [兼容性说明](docs/compatibility.md)。
 
-## 数据与使用边界
+## <img src="docs/assets/icons/shield.svg" width="22" height="22" alt=""> 数据与使用边界
 
 - 输入文件保持原样，输出通过浏览器另存，不覆盖原文件。
 - 现代版单文件上限 30 MB，Win7 版 10 MB；其他容量限制见 [容量与数据说明](docs/usage.md#容量与数据说明)。
@@ -60,7 +60,7 @@ Win7 包完整解压后，双击顶层的 `01-Install-ExcelBomb.exe`；`00-Start
 - 公式通常使用文件已有的缓存结果，不执行通用 Excel 公式重算。重要结果应与原表核对。
 - 涉密材料应在符合要求的本地环境处理；反馈、截图和测试样例不要包含真实业务数据。
 
-## 文档与开发
+## <img src="docs/assets/icons/book.svg" width="22" height="22" alt=""> 文档与开发
 
 | 文档 | 内容 |
 | --- | --- |
@@ -81,7 +81,7 @@ python3 site/scripts/local_server.py --serve
 
 打开 <http://127.0.0.1:8769/>。修改网页功能后，在 `site/` 运行 `npm run build:offline` 与 `npm test`，详细流程见 [开发与测试](DEVELOPMENT.md)。
 
-## 授权与作者
+## <img src="docs/assets/icons/pen.svg" width="22" height="22" alt=""> 授权与作者
 
 © 2026 万晔 · Designed by **Wan Ye** · [All in WAN 工具集](https://github.com/SEU-Peter/All-in-WAN)
 

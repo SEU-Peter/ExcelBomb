@@ -110,6 +110,21 @@ CGO_ENABLED=0 /绝对路径/go1.20.14/bin/go test ./...
 
 这些检查区分构建、静态检查、现代浏览器内的接口模拟与目标机器测试。当前没有真实 Win7 / IE11 验证记录，发布说明须保留这一限制。
 
+## README 封面与图标
+
+封面与图标由 `scripts/build-readme-assets.py` 生成，独立于网页功能构建。ExcelBomb 字标直接读取网页使用的 `site/dist/vendor/pacifico.ttf`，经 HarfBuzz 排版后转换为 SVG 路径，保证 GitHub 显示同款连笔字体，不依赖访问者安装字体或加载外部资源。字体授权保留在原资源许可证目录。
+
+仅重新生成文档资源时，准备独立的 Python 环境：
+
+```sh
+python3 -m venv .local-backups/docs-assets-venv
+.local-backups/docs-assets-venv/bin/python -m pip install -r scripts/requirements-doc-assets.txt
+.local-backups/docs-assets-venv/bin/python scripts/build-readme-assets.py excelbomb
+python3 scripts/check-repository.py
+```
+
+更新后检查浅色、深色封面及手机阅读效果。图标使用与界面一致的线框语言；图片内保留说明文字，README 图标不替代可读的章节标题。此流程不修改软件功能、不生成安装包或 Release。
+
 ## 发布
 
 用户明确要求：仅在收到后续“打包”或“生成 Release”指令时，才生成安装包、打标签和发布 Release。日常优化只运行本地构建与检查；`build:offline` 和 Win7 `build.mjs` 用于本地网页同步，不自动执行两平台打包脚本或发布命令。
