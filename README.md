@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/SEU-Peter/ExcelBomb/releases/latest"><img src="https://img.shields.io/github/v/release/SEU-Peter/ExcelBomb?style=flat&amp;label=release&amp;labelColor=343e36&amp;color=188451" alt="最新版本"></a>
-  <a href="https://github.com/SEU-Peter/ExcelBomb/actions/workflows/checks.yml"><img src="https://img.shields.io/github/actions/workflow/status/SEU-Peter/ExcelBomb/checks.yml?branch=main&amp;style=flat&amp;label=checks&amp;labelColor=343e36" alt="仓库自动检查状态"></a>
+  <a href="https://github.com/SEU-Peter/ExcelBomb/actions/workflows/checks.yml"><img src="https://github.com/SEU-Peter/ExcelBomb/actions/workflows/checks.yml/badge.svg?branch=main" alt="仓库自动检查状态"></a>
   <a href="https://github.com/SEU-Peter/ExcelBomb/stargazers"><img src="https://img.shields.io/github/stars/SEU-Peter/ExcelBomb?style=flat&amp;logo=github&amp;label=Stars&amp;labelColor=343e36&amp;color=8a7450" alt="GitHub Stars"></a>
   <a href="https://github.com/SEU-Peter/ExcelBomb/commits/main/"><img src="https://img.shields.io/github/last-commit/SEU-Peter/ExcelBomb/main?style=flat&amp;label=last%20commit&amp;labelColor=343e36&amp;color=6c8565" alt="最近提交时间"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-647f60?style=flat&amp;labelColor=343e36" alt="欢迎贡献"></a>
